@@ -10,6 +10,14 @@
 
 A one-page resume for students and graduates of Institut National Polytechnique de Toulouse in Toulouse, Occitanie, applying in software and IT: education, experience, projects and technical skills. Single column, easy to read and friendly to applicant tracking systems. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Institut National Polytechnique de Toulouse (Toulouse INP) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Institut National Polytechnique de Toulouse resume template, Institut National Polytechnique de Toulouse resume, Institut National Polytechnique de Toulouse CV, Toulouse INP resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
